@@ -1,0 +1,807 @@
+/* ================================
+   FACCIONES.CSS
+================================ */
+
+/* ── HERO ─────────────────────── */
+.fac-hero {
+    padding: 6rem 2rem 4rem;
+    text-align: center;
+    background: radial-gradient(ellipse at center, #0d0d1a 0%, #07070d 70%);
+    border-bottom: 1px solid var(--borde);
+}
+
+.fac-eyebrow {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--dorado);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.fac-titulo {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    color: var(--texto-principal);
+    margin-bottom: 1.5rem;
+}
+
+.fac-sub {
+    max-width: 640px;
+    margin: 0 auto 3rem;
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Medidor de visibilidad */
+.visibilidad-medidor {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    height: 60px;
+}
+
+.vm-linea {
+    position: absolute;
+    top: 8px;
+    left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--dorado) 0%, var(--azul-nen) 35%, #a02020 65%, #000 100%);
+    border-radius: 2px;
+}
+
+.vm-punto {
+    position: absolute;
+    top: 0;
+    left: var(--pos);
+    transform: translateX(-50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--fondo-principal);
+    border: 2px solid var(--texto-secundario);
+}
+
+.vm-punto span {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--texto-secundario);
+    white-space: nowrap;
+}
+
+/* ── SECCIONES GENERALES ──────── */
+.fac-seccion {
+    padding: 5rem 2rem;
+    border-bottom: 1px solid var(--borde);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.fac-header {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.fac-nivel {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: var(--texto-secundario);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.fac-header h2 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--texto-principal);
+    margin-bottom: 0.8rem;
+}
+
+.fac-tagline {
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Nivel público — dorado */
+.nivel-publico .fac-nivel { color: var(--dorado); }
+.nivel-publico .fac-header h2 { color: var(--dorado); }
+
+/* Nivel institucional — azul */
+.nivel-institucional .fac-nivel { color: var(--azul-nen); }
+.nivel-institucional .fac-header h2 { color: var(--azul-nen); }
+
+/* Nivel criminal — rojo */
+.nivel-criminal .fac-nivel { color: #ff6666; }
+.nivel-criminal .fac-header h2 { color: #ff6666; }
+
+/* ── CONTENIDO GRID ───────────── */
+.fac-contenido-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 3rem;
+    margin-bottom: 2.5rem;
+}
+
+.fac-texto p {
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.fac-lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.fac-stat-card {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    text-align: center;
+}
+
+.fac-stat-card.rojo { border-color: rgba(255,102,102,0.3); }
+
+.fsc-num {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--dorado);
+}
+
+.fac-stat-card.rojo .fsc-num { color: #ff6666; }
+
+.fsc-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--texto-secundario);
+}
+
+/* ── RANGOS CAZADORES ─────────── */
+.fac-rangos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.rango-item {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-left: 3px solid var(--dorado);
+    border-radius: 0 4px 4px 0;
+    padding: 1.2rem;
+}
+
+.rango-nombre {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--dorado);
+    margin-bottom: 0.5rem;
+}
+
+.rango-desc {
+    font-size: 0.82rem;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+/* ── ZODIACOS / V5 ────────────── */
+.zodiacos-v5-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.zv-card {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    padding: 1.5rem;
+}
+
+.zv-card h3 {
+    font-size: 1.1rem;
+    color: var(--azul-nen);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.zv-card p {
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    line-height: 1.7;
+    margin-bottom: 0.8rem;
+}
+
+.zv-tag {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--azul-nen);
+    border: 1px solid rgba(74,158,255,0.3);
+    background: rgba(74,158,255,0.06);
+    padding: 0.4rem 0.7rem;
+    border-radius: 2px;
+    margin-top: 1rem;
+}
+
+.dato-curioso-banner {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    background: rgba(74,158,255,0.05);
+    border: 1px solid rgba(74,158,255,0.3);
+    border-radius: 4px;
+    padding: 1.2rem 1.5rem;
+}
+
+.dcb-icono { font-size: 1.5rem; flex-shrink: 0; }
+
+.dato-curioso-banner p {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    line-height: 1.7;
+}
+
+/* ── BRIGADA FANTASMA ─────────── */
+.miembros-destacados {
+    margin-top: 2rem;
+}
+
+.miembros-destacados h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff6666;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255,102,102,0.2);
+    padding-bottom: 0.6rem;
+}
+
+.miembro-card {
+    display: flex;
+    gap: 1.2rem;
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    padding: 1.2rem;
+    margin-bottom: 0.8rem;
+    align-items: flex-start;
+}
+
+.mc-numero {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #ff6666;
+    opacity: 0.6;
+    min-width: 50px;
+}
+
+.mc-info h5 {
+    font-size: 0.95rem;
+    color: var(--texto-principal);
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.mc-info p {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    line-height: 1.65;
+}
+
+/* ── HORMIGAS QUIMERA ─────────── */
+.nivel-quimera .fac-header h2 { color: #ff8855; }
+.nivel-quimera .fac-nivel { color: #ff8855; }
+
+.dato-curioso-banner.rojo-banner {
+    background: rgba(255,102,102,0.05);
+    border-color: rgba(255,102,102,0.3);
+}
+
+/* ── IMPERIO KAKIN ────────────── */
+.nivel-kakin .fac-header h2 { color: #ffd700; }
+.nivel-kakin .fac-nivel { color: #ffd700; }
+
+.subseccion-titulo-azul {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ffd700;
+    margin: 2.5rem 0 1.2rem;
+    border-bottom: 1px solid rgba(255,215,0,0.2);
+    padding-bottom: 0.6rem;
+}
+
+.mafias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.mafia-card {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-top: 3px solid #ffd700;
+    border-radius: 0 0 4px 4px;
+    padding: 1.2rem;
+}
+
+.mafia-card h5 {
+    font-size: 1rem;
+    color: var(--texto-principal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.4rem;
+}
+
+.mafia-lider {
+    display: block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ffd700;
+    margin-bottom: 0.7rem;
+}
+
+.mafia-card p {
+    font-size: 0.82rem;
+    color: var(--texto-secundario);
+    line-height: 1.65;
+}
+
+.dato-curioso-banner.azul-banner {
+    background: rgba(255,215,0,0.05);
+    border-color: rgba(255,215,0,0.3);
+}
+
+/* ── RAZAS Y CRIATURAS ────────── */
+.nivel-razas .fac-header h2 { color: #4aff9e; }
+.nivel-razas .fac-nivel { color: #4aff9e; }
+
+.razas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+}
+
+.raza-card {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    padding: 1.5rem;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.raza-card:hover {
+    border-color: #4aff9e;
+    transform: translateY(-3px);
+}
+
+.raza-icono {
+    font-size: 1.8rem;
+    margin-bottom: 0.6rem;
+}
+
+.raza-card h4 {
+    font-size: 1rem;
+    color: var(--texto-principal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.4rem;
+}
+
+.raza-tag {
+    display: block;
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #4aff9e;
+    margin-bottom: 0.8rem;
+}
+
+.raza-card p {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    line-height: 1.7;
+}
+
+/* ═══════════════════════════════
+   SECCIÓN B — ARCHIVO CLASIFICADO
+═══════════════════════════════ */
+.nivel-clasificado {
+    background: #050507;
+    border: 1px solid rgba(204,34,68,0.2);
+    border-radius: 4px;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+    padding: 3rem 2rem;
+    position: relative;
+}
+
+.nivel-clasificado::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        135deg,
+        rgba(204,34,68,0.015) 0px,
+        rgba(204,34,68,0.015) 2px,
+        transparent 2px,
+        transparent 12px
+    );
+    pointer-events: none;
+}
+
+.clasificado-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.clasif-sello {
+    display: inline-block;
+    border: 2px solid #cc2244;
+    color: #cc2244;
+    font-size: 0.7rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 0.5rem 1.2rem;
+    transform: rotate(-2deg);
+    margin-bottom: 1.5rem;
+    border-radius: 2px;
+}
+
+.rojo-nivel { color: #cc2244 !important; }
+
+.nivel-clasificado .clasificado-header h2 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 6px;
+    -webkit-text-stroke: 1px #cc2244;
+    margin: 1rem 0;
+}
+
+.clasif-tagline {
+    color: rgba(204,34,68,0.7);
+    font-style: italic;
+}
+
+.clasif-intro {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    position: relative;
+    z-index: 1;
+}
+
+.clasif-intro p {
+    color: var(--texto-secundario);
+    line-height: 1.85;
+    margin-bottom: 1rem;
+    font-size: 0.92rem;
+}
+
+.censura {
+    background: #cc2244;
+    color: transparent;
+    padding: 0 0.4rem;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    user-select: none;
+}
+
+.censura:hover {
+    background: rgba(204,34,68,0.15);
+    color: #fff;
+    text-decoration: underline;
+}
+
+.censura::after {
+    content: attr(data-real);
+    display: none;
+}
+
+.censura:hover::after {
+    display: inline;
+}
+
+.censura:hover {
+    font-size: 0;
+}
+
+.censura:hover::after {
+    font-size: 0.92rem;
+}
+
+.clasif-instruccion {
+    text-align: center;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(204,34,68,0.5);
+}
+
+/* Custodio cards */
+.custodio-card {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2rem;
+    background: rgba(10,10,15,0.6);
+    border: 1px solid rgba(204,34,68,0.15);
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.custodio-principal {
+    border-color: rgba(204,34,68,0.4);
+    margin-bottom: 3rem;
+}
+
+.cc-imagen .img-placeholder {
+    aspect-ratio: 3/4;
+    background: rgba(0,0,0,0.4);
+    border: 2px dashed rgba(204,34,68,0.2);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.cc-imagen .img-placeholder span:first-child {
+    font-size: 2.5rem;
+    opacity: 0.3;
+}
+
+.ip-texto {
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(136,136,153,0.4);
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.cc-rango {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #cc2244;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.cc-info h3 {
+    font-size: 1.6rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+}
+
+.cc-datos-rapidos {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.cc-datos-rapidos span {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: rgba(204,34,68,0.08);
+    border: 1px solid rgba(204,34,68,0.2);
+    color: var(--texto-secundario);
+    padding: 0.25rem 0.6rem;
+    border-radius: 2px;
+}
+
+.cc-info > p {
+    color: var(--texto-secundario);
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin-bottom: 0.8rem;
+}
+
+/* Hatsu box dentro de custodio */
+.hatsu-box {
+    background: rgba(0,0,0,0.4);
+    border: 1px solid rgba(204,34,68,0.2);
+    border-radius: 4px;
+    padding: 1.2rem;
+    margin-top: 1rem;
+}
+
+.hatsu-box h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.hatsu-tipo {
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #cc2244;
+    background: rgba(204,34,68,0.1);
+    padding: 0.2rem 0.5rem;
+    border-radius: 2px;
+    font-weight: normal;
+}
+
+.hatsu-box p {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    line-height: 1.7;
+}
+
+.condicion-box {
+    margin-top: 0.8rem;
+    border-left: 3px solid #cc2244;
+    background: rgba(204,34,68,0.04);
+    padding: 0.6rem 1rem;
+    border-radius: 0 4px 4px 0;
+}
+
+.cb-label {
+    display: block;
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #cc2244;
+    margin-bottom: 0.4rem;
+}
+
+.condicion-box p {
+    font-size: 0.8rem;
+}
+
+/* Subsección */
+.subseccion-titulo {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #cc2244;
+    margin: 2.5rem 0 1.5rem;
+    border-bottom: 1px solid rgba(204,34,68,0.2);
+    padding-bottom: 0.6rem;
+    position: relative;
+    z-index: 1;
+}
+
+.custodios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.custodio-vacante {
+    opacity: 0.6;
+}
+
+.custodio-vacante .cc-info h3 {
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 4px;
+}
+
+.vacante-img .img-placeholder {
+    border-style: dotted;
+}
+
+/* Agentes */
+.agentes-intro {
+    color: var(--texto-secundario);
+    font-size: 0.88rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.agentes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.agente-card {
+    background: rgba(10,10,15,0.6);
+    border: 1px solid rgba(204,34,68,0.15);
+    border-radius: 4px;
+    padding: 1.2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.agente-num {
+    font-size: 1.8rem;
+    font-weight: 900;
+    font-family: monospace;
+    color: #cc2244;
+    opacity: 0.5;
+}
+
+.agente-info h5 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+    margin-bottom: 0.4rem;
+}
+
+.agente-info p {
+    font-size: 0.78rem;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+.clasif-footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed rgba(204,34,68,0.2);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: rgba(204,34,68,0.4);
+    position: relative;
+    z-index: 1;
+}
+
+/* ── RESPONSIVE ───────────────── */
+@media (max-width: 900px) {
+    .fac-contenido-grid { grid-template-columns: 1fr; }
+    .zodiacos-v5-grid { grid-template-columns: 1fr; }
+    .fac-rangos { grid-template-columns: 1fr; }
+    .mafias-grid { grid-template-columns: 1fr; }
+    .razas-grid { grid-template-columns: 1fr; }
+    .custodio-card { grid-template-columns: 1fr; }
+    .cc-imagen .img-placeholder { aspect-ratio: 16/9; }
+    .agentes-grid { grid-template-columns: 1fr; }
+    .visibilidad-medidor { height: 100px; }
+    .vm-punto span { white-space: normal; width: 80px; text-align: center; }
+}

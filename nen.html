@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Nen — Wiki</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/nen.css">
+</head>
+<body class="nen-page">
+
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="personajes.html">Personajes</a>
+            <a href="mundo.html">El Mundo</a>
+            <a href="nen.html">Sistema Nen</a>
+            <a href="facciones.html">Facciones</a>
+            <a href="cronologia.html">Cronología</a>
+            <a href="arbol.html">Árbol Familiar</a>
+            <a href="buscador.html">Buscador</a>
+        </nav>
+    </header>
+
+    <!-- ═══════════════════════════════════════
+         HERO — HEXÁGONO CENTRAL
+    ═══════════════════════════════════════ -->
+    <section class="nen-hero">
+        <div class="nen-hero-fondo-aura"></div>
+
+        <div class="nen-hero-izquierda">
+            <span class="nen-eyebrow">念 · Nen · 念 · Nen · 念 · Nen · 念</span>
+            <h1 class="nen-titulo">
+                <span class="nen-titulo-linea">El Aura</span>
+                <span class="nen-titulo-linea acento">es Voluntad</span>
+                <span class="nen-titulo-linea">hecha Energía</span>
+            </h1>
+            <p class="nen-hero-desc">El Nen es la capacidad de controlar el aura vital que poseen todos los seres vivos. El aura representa la voluntad, emociones y esencia del usuario. Su dominio separa a los humanos ordinarios de quienes realmente mueven el mundo.</p>
+            <div class="nen-hero-datos">
+                <div class="nen-dato"><span class="nd-num">6</span><span class="nd-label">Tipos de Nen</span></div>
+                <div class="nen-dato"><span class="nd-num">12</span><span class="nd-label">Técnicas base</span></div>
+                <div class="nen-dato"><span class="nd-num">∞</span><span class="nd-label">Hatsus posibles</span></div>
+            </div>
+        </div>
+
+        <!-- HEXÁGONO SVG INTERACTIVO -->
+        <div class="hex-zona">
+            <div class="hex-label-top">Diagrama de Afinidad Nen</div>
+            <div class="hex-contenedor-principal">
+                <svg class="hex-svg-fondo" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Hexágono exterior punteado -->
+                    <polygon points="250,30 450,145 450,355 250,470 50,355 50,145"
+                        fill="none" stroke="rgba(201,168,76,0.08)" stroke-width="1" stroke-dasharray="6,6"/>
+                    <polygon points="250,70 420,167 420,333 250,430 80,333 80,167"
+                        fill="none" stroke="rgba(201,168,76,0.05)" stroke-width="1"/>
+                    <!-- Líneas de conexión entre todos los nodos -->
+                    <!-- Potenciador (250,60) a todos -->
+                    <line class="hex-linea" id="l-pe" x1="250" y1="60" x2="430" y2="165" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" id="l-pm" x1="250" y1="60" x2="430" y2="335" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" id="l-pe2" x1="250" y1="60" x2="250" y2="440" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <line class="hex-linea" id="l-pt" x1="250" y1="60" x2="70" y2="165" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" id="l-pma" x1="250" y1="60" x2="70" y2="335" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <!-- Emisor (430,165) a todos -->
+                    <line class="hex-linea" x1="430" y1="165" x2="430" y2="335" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" x1="430" y1="165" x2="250" y2="440" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <line class="hex-linea" x1="430" y1="165" x2="70" y2="165" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <line class="hex-linea" x1="430" y1="165" x2="70" y2="335" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <!-- Manipulador (430,335) a resto -->
+                    <line class="hex-linea" x1="430" y1="335" x2="250" y2="440" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" x1="430" y1="335" x2="70" y2="165" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <line class="hex-linea" x1="430" y1="335" x2="70" y2="335" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <!-- Especialista (250,440) a resto -->
+                    <line class="hex-linea" x1="250" y1="440" x2="70" y2="335" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <line class="hex-linea" x1="250" y1="440" x2="70" y2="165" stroke="#1a1a2a" stroke-width="1" stroke-dasharray="4,6"/>
+                    <!-- Materializador (70,335) a Transmutador -->
+                    <line class="hex-linea" x1="70" y1="335" x2="70" y2="165" stroke="#2a2a3a" stroke-width="1.5"/>
+                    <!-- Círculo central -->
+                    <circle cx="250" cy="250" r="3" fill="#2a2a3a"/>
+                    <circle cx="250" cy="250" r="40" fill="none" stroke="rgba(201,168,76,0.06)" stroke-width="1"/>
+                    <circle cx="250" cy="250" r="80" fill="none" stroke="rgba(201,168,76,0.04)" stroke-width="1" stroke-dasharray="3,8"/>
+                </svg>
+
+                <!-- NODOS INTERACTIVOS -->
+                <button class="hex-nodo" id="nodo-poten" data-tipo="potenciador"
+                    style="top:2%;left:50%;transform:translateX(-50%)">
+                    <div class="hn-punto" style="--color:#ff4444"></div>
+                    <div class="hn-kanji">強化系</div>
+                    <div class="hn-nombre">Potenciador</div>
+                </button>
+
+                <button class="hex-nodo" id="nodo-emis" data-tipo="emisor"
+                    style="top:25%;right:3%">
+                    <div class="hn-punto" style="--color:#4a9eff"></div>
+                    <div class="hn-kanji">放出系</div>
+                    <div class="hn-nombre">Emisor</div>
+                </button>
+
+                <button class="hex-nodo" id="nodo-manip" data-tipo="manipulador"
+                    style="top:59%;right:3%">
+                    <div class="hn-punto" style="--color:#ffd700"></div>
+                    <div class="hn-kanji">操作系</div>
+                    <div class="hn-nombre">Manipulador</div>
+                </button>
+
+                <button class="hex-nodo" id="nodo-espec" data-tipo="especialista"
+                    style="bottom:2%;left:50%;transform:translateX(-50%)">
+                    <div class="hn-punto" style="--color:#ff9944"></div>
+                    <div class="hn-kanji">特質系</div>
+                    <div class="hn-nombre">Especialista</div>
+                </button>
+
+                <button class="hex-nodo" id="nodo-mater" data-tipo="materializador"
+                    style="top:59%;left:3%">
+                    <div class="hn-punto" style="--color:#4aff9e"></div>
+                    <div class="hn-kanji">具現化系</div>
+                    <div class="hn-nombre">Materializador</div>
+                </button>
+
+                <button class="hex-nodo" id="nodo-trans" data-tipo="transmutador"
+                    style="top:25%;left:3%">
+                    <div class="hn-punto" style="--color:#b388ff"></div>
+                    <div class="hn-kanji">変化系</div>
+                    <div class="hn-nombre">Transmutador</div>
+                </button>
+
+                <!-- PANEL CENTRAL DEL HEXÁGONO -->
+                <div class="hex-panel-central" id="hex-panel">
+                    <div class="hpc-default">
+                        <span>念</span>
+                        <p>Hover sobre un tipo</p>
+                    </div>
+                    <div class="hpc-info" id="hpc-info" style="display:none">
+                        <div class="hpc-nombre" id="hpc-nombre"></div>
+                        <div class="hpc-kanji" id="hpc-kanji"></div>
+                        <div class="hpc-desc" id="hpc-desc"></div>
+                    </div>
+                </div>
+            </div>
+            <p class="hex-instruccion">Hover sobre cada nodo para explorar el tipo</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TÉCNICAS FUNDAMENTALES
+    ═══════════════════════════════════════ -->
+    <section class="nen-seccion fondo-b">
+        <div class="ns-header">
+            <div class="ns-linea"></div>
+            <h2>Técnicas Fundamentales</h2>
+            <div class="ns-linea"></div>
+        </div>
+        <p class="ns-sub">Las cuatro técnicas base que todo usuario debe dominar antes de desarrollar su Hatsu.</p>
+
+        <div class="tecnicas-fund-grid">
+            <div class="tf-card">
+                <div class="tf-kanji" style="color:#c9a84c">纏</div>
+                <div class="tf-body">
+                    <h3>Ten <span>纏</span></h3>
+                    <p>Mantiene el aura alrededor del cuerpo formando una capa protectora constante. Evita que el aura se escape, protege del desgaste físico, reduce el envejecimiento y defiende al usuario del aura hostil.</p>
+                    <div class="tf-tag">Defensa base · Siempre activa</div>
+                </div>
+            </div>
+            <div class="tf-card">
+                <div class="tf-kanji" style="color:#4aff9e">絶</div>
+                <div class="tf-body">
+                    <h3>Zetsu <span>絶</span></h3>
+                    <p>Cierra completamente los nodos de aura. Permite ocultar la presencia del usuario y recuperar energía más rápido. Aumenta la percepción del entorno. Deja al usuario totalmente indefenso ante ataques Nen.</p>
+                    <div class="tf-tag warning">Doble filo — sigilo total, defensa cero</div>
+                </div>
+            </div>
+            <div class="tf-card">
+                <div class="tf-kanji" style="color:#ff4444">練</div>
+                <div class="tf-body">
+                    <h3>Ren <span>練</span></h3>
+                    <p>Aumenta enormemente la cantidad e intensidad del aura liberada alrededor del cuerpo. Incrementa las capacidades físicas y genera una presión espiritual peligrosa capaz de dañar a personas sin protección Nen.</p>
+                    <div class="tf-tag danger">Presión espiritual — riesgo para no usuarios</div>
+                </div>
+            </div>
+            <div class="tf-card">
+                <div class="tf-kanji" style="color:#4a9eff">発</div>
+                <div class="tf-body">
+                    <h3>Hatsu <span>発</span></h3>
+                    <p>La manifestación personal del aura. Permite aplicar el tipo de Nen propio para crear habilidades únicas basadas en la voluntad, personalidad y afinidad natural del individuo. El sello de identidad de cada usuario.</p>
+                    <div class="tf-tag special">Identidad única — no hay dos iguales</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         TÉCNICAS AVANZADAS
+    ═══════════════════════════════════════ -->
+    <section class="nen-seccion fondo-a">
+        <div class="ns-header">
+            <div class="ns-linea"></div>
+            <h2>Técnicas Avanzadas</h2>
+            <div class="ns-linea"></div>
+        </div>
+
+        <div class="tecnicas-avz-grid">
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">凝</span>
+                    <h4>Gyo</h4>
+                </div>
+                <p>Concentra gran cantidad de aura en una parte específica del cuerpo sin abandonar la defensa general. Usado en los ojos para detectar aura oculta — esencial para ver técnicas In.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">隠</span>
+                    <h4>In</h4>
+                </div>
+                <p>Oculta el aura sin detener su funcionamiento. Las técnicas Nen siguen activas pero se vuelven invisibles para quienes no usen Gyo. Base del combate invisible.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">円</span>
+                    <h4>En</h4>
+                </div>
+                <p>Expansión del aura alrededor del usuario. Detecta cualquier movimiento o presencia dentro del área. Cazador de primera clase: 50m. Zeno Zoldyck: 300m.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">堅</span>
+                    <h4>Ken</h4>
+                </div>
+                <p>Técnica defensiva que mantiene gran cantidad de aura cubriendo todo el cuerpo de forma constante. Permite resistir ataques poderosos durante combates prolongados.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">周</span>
+                    <h4>Shu</h4>
+                </div>
+                <p>Recubre objetos con aura propia. Los convierte en extensiones directas del Nen del usuario. Los yo-yos de Killua y el abanico de Kalluto funcionan mediante Shu.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">硬</span>
+                    <h4>Ko</h4>
+                </div>
+                <p>Concentra prácticamente toda el aura en un solo punto. Ataque o defensa extremo — el resto del cuerpo queda completamente vulnerable. Máximo poder, máximo riesgo.</p>
+            </div>
+            <div class="ta-card">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">流</span>
+                    <h4>Ryu</h4>
+                </div>
+                <p>Control dinámico del aura en combate. Redistribuye constantemente entre ataque y defensa según la situación. Característica de usuarios experimentados.</p>
+            </div>
+            <div class="ta-card ta-card-doble">
+                <div class="ta-top">
+                    <span class="ta-kanji-sm">制</span>
+                    <h4>Condición & Limitación</h4>
+                </div>
+                <div class="cond-lim-grid">
+                    <div class="cl-item">
+                        <span class="cl-titulo">Condición — 制約</span>
+                        <p>Regla añadida voluntariamente a una habilidad. A mayor restricción, mayor poder obtenido. Las condiciones más estrictas producen los Hatsus más devastadores.</p>
+                    </div>
+                    <div class="cl-item cl-item-peligro">
+                        <span class="cl-titulo">Limitación / Juramento — 誓約</span>
+                        <p>Restricción autoimpuesta que perjudica directamente al usuario. A mayor riesgo personal, mayor aumento de poder. Romper una limitación provoca castigo severo e irreversible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         LOS SEIS TIPOS
+    ═══════════════════════════════════════ -->
+    <section class="nen-seccion fondo-b tipos-seccion">
+        <div class="ns-header">
+            <div class="ns-linea"></div>
+            <h2>Los Seis Tipos de Nen</h2>
+            <div class="ns-linea"></div>
+        </div>
+        <p class="ns-sub">Cada persona nace con afinidad hacia uno de estos seis tipos. La afinidad determina la eficiencia natural — no el límite real de poder.</p>
+
+        <div class="tipos-grid">
+
+            <!-- POTENCIADOR -->
+            <div class="tipo-card" style="--tc:#ff4444">
+                <div class="tc-imagen potenciador-fondo">
+                    <div class="img-placeholder">
+                        <span>⚡</span>
+                        <span class="ip-texto">Potenciador · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#ff4444;color:#000">強化系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#ff4444">Potenciador</h3>
+                        <span class="tc-en">Enhancement</span>
+                    </div>
+                    <p>Fortalece las capacidades físicas naturales y los objetos que toca. El tipo más eficiente en combate directo — no necesita habilidades elaboradas para ser devastador. Un Potenciador de alto nivel puede destruir montañas usando únicamente Ten, Ren y Ko combinados.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Combate directo · Resistencia · Fuerza bruta</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Flame Prest</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Gon · Uvogin · Phinks</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EMISOR -->
+            <div class="tipo-card" style="--tc:#4a9eff">
+                <div class="tc-imagen emisor-fondo">
+                    <div class="img-placeholder">
+                        <span>💠</span>
+                        <span class="ip-texto">Emisor · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#4a9eff;color:#000">放出系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#4a9eff">Emisor</h3>
+                        <span class="tc-en">Emission</span>
+                    </div>
+                    <p>Separa el aura del cuerpo manteniendo su potencia a largas distancias. Especialistas en ataques de largo alcance y proyección de aura pura. A diferencia de los Transmutadores, no modifican las propiedades — la mantienen pura y la proyectan con precisión.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Largo alcance · Proyección · Presión de área</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Máximo Zoldyck · Silva Zoldyck</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Leorio · Franklin · Silva</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TRANSMUTADOR -->
+            <div class="tipo-card" style="--tc:#b388ff">
+                <div class="tc-imagen transmutador-fondo">
+                    <div class="img-placeholder">
+                        <span>⚡</span>
+                        <span class="ip-texto">Transmutador · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#b388ff;color:#000">変化系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#b388ff">Transmutador</h3>
+                        <span class="tc-en">Transmutation</span>
+                    </div>
+                    <p>Modifica las propiedades del aura para imitar sustancias o fenómenos — electricidad, calor, elasticidad, veneno, vibración. Son considerados los usuarios más caprichosos e impredecibles del sistema Nen.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Versatilidad · Creatividad · Imprevisibilidad</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Killua Zoldyck</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Killua · Hisoka · Zeno</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MANIPULADOR -->
+            <div class="tipo-card" style="--tc:#ffd700">
+                <div class="tc-imagen manipulador-fondo">
+                    <div class="img-placeholder">
+                        <span>🎯</span>
+                        <span class="ip-texto">Manipulador · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#ffd700;color:#000">操作系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#ffd700">Manipulador</h3>
+                        <span class="tc-en">Manipulation</span>
+                    </div>
+                    <p>Impone la voluntad sobre objetos o seres vivos. Sus habilidades pueden decidir una pelea entera con un solo movimiento bien ejecutado. Considerados los más racionales y lógicos — aplican condiciones complejas que incrementan su poder exponencialmente.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Control · Estrategia · Combate indirecto</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Illumi · Kikyo · Kalluto</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Illumi · Shoot · Knov</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MATERIALIZADOR -->
+            <div class="tipo-card" style="--tc:#4aff9e">
+                <div class="tc-imagen materializador-fondo">
+                    <div class="img-placeholder">
+                        <span>💎</span>
+                        <span class="ip-texto">Materializador · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#4aff9e;color:#000">具現化系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#4aff9e">Materializador</h3>
+                        <span class="tc-en">Conjuration</span>
+                    </div>
+                    <p>Crea objetos físicos reales mediante su aura. Los objetos poseen reglas específicas que amplifican su poder cuanto más estrictas sean. Los más detallistas del sistema — requieren visualización precisa y concentración sostenida.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Creación · Reglas complejas · Versatilidad táctica</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Milluki Zoldyck</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Kurapika · Kite</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ESPECIALISTA -->
+            <div class="tipo-card tipo-especialista" style="--tc:#ff9944">
+                <div class="tc-imagen especialista-fondo">
+                    <div class="img-placeholder">
+                        <span>✨</span>
+                        <span class="ip-texto">Especialista · Imagen pendiente</span>
+                    </div>
+                </div>
+                <div class="tc-badge" style="background:#ff9944;color:#000">特質系</div>
+                <div class="tc-cuerpo">
+                    <div class="tc-titulo-wrap">
+                        <h3 style="color:#ff9944">Especialista</h3>
+                        <span class="tc-en">Specialization</span>
+                    </div>
+                    <p>La categoría más rara del Nen. Habilidades que no siguen las reglas normales del sistema — robar poderes ajenos, conceder deseos, ver el futuro. No existe compatibilidad porcentual fija con otras categorías. Su afinidad puede cambiar según condiciones únicas.</p>
+                    <div class="tc-meta">
+                        <div class="tc-meta-fila"><span>Fortaleza</span><span>Poder fuera de clasificación</span></div>
+                        <div class="tc-meta-fila"><span>En esta historia</span><span>Alluka / Nanika</span></div>
+                        <div class="tc-meta-fila"><span>Canon HxH</span><span>Chrollo · Neon · Kurapika (modo)</span></div>
+                    </div>
+                    <div class="espec-aviso">⚠️ Fuera del sistema estándar de afinidad</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         REGLAS DE AFINIDAD — CORREGIDAS
+    ═══════════════════════════════════════ -->
+    <section class="nen-seccion fondo-a">
+        <div class="ns-header">
+            <div class="ns-linea"></div>
+            <h2>Reglas de Afinidad</h2>
+            <div class="ns-linea"></div>
+        </div>
+        <p class="ns-sub">La eficiencia natural de cada usuario en categorías distintas a la propia depende de su distancia en el hexágono. El Especialista queda fuera de este sistema.</p>
+
+        <div class="afinidad-nota-espec">
+            <span>⚠️</span>
+            <p>La Especialización no tiene porcentaje fijo de afinidad con ningún otro tipo. No existe una relación equilibrada o predecible con ella. Esta tabla solo aplica a los cinco tipos estándar.</p>
+        </div>
+
+        <div class="afinidad-grid">
+
+            <!-- POTENCIADOR -->
+            <div class="af-card" data-color="#ff4444">
+                <div class="af-header" style="border-color:#ff4444">
+                    <span style="color:#ff4444">Potenciador</span>
+                    <span class="af-kanji">強化系</span>
+                </div>
+                <div class="af-barras">
+                    <div class="af-fila"><span class="af-tipo">Potenciación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:100%;background:#ff4444">100%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Emisión</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#4a9eff">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Transmutación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#b388ff">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Manipulación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Materialización</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila af-fila-espec"><span class="af-tipo">Especialización</span>
+                        <div class="af-barra-wrap af-barra-espec"><span>Sin relación definida</span></div></div>
+                </div>
+            </div>
+
+            <!-- EMISOR -->
+            <div class="af-card" data-color="#4a9eff">
+                <div class="af-header" style="border-color:#4a9eff">
+                    <span style="color:#4a9eff">Emisor</span>
+                    <span class="af-kanji">放出系</span>
+                </div>
+                <div class="af-barras">
+                    <div class="af-fila"><span class="af-tipo">Emisión</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:100%;background:#4a9eff">100%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Potenciación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#ff4444">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Manipulación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#ffd700">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Transmutación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Materialización</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:40%;background:#333">40%</div></div></div>
+                    <div class="af-fila af-fila-espec"><span class="af-tipo">Especialización</span>
+                        <div class="af-barra-wrap af-barra-espec"><span>Sin relación definida</span></div></div>
+                </div>
+            </div>
+
+            <!-- TRANSMUTADOR -->
+            <div class="af-card" data-color="#b388ff">
+                <div class="af-header" style="border-color:#b388ff">
+                    <span style="color:#b388ff">Transmutador</span>
+                    <span class="af-kanji">変化系</span>
+                </div>
+                <div class="af-barras">
+                    <div class="af-fila"><span class="af-tipo">Transmutación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:100%;background:#b388ff">100%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Potenciación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#ff4444">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Materialización</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#4aff9e">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Emisión</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Manipulación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:40%;background:#333">40%</div></div></div>
+                    <div class="af-fila af-fila-espec"><span class="af-tipo">Especialización</span>
+                        <div class="af-barra-wrap af-barra-espec"><span>Sin relación definida</span></div></div>
+                </div>
+            </div>
+
+            <!-- MANIPULADOR -->
+            <div class="af-card" data-color="#ffd700">
+                <div class="af-header" style="border-color:#ffd700">
+                    <span style="color:#ffd700">Manipulador</span>
+                    <span class="af-kanji">操作系</span>
+                </div>
+                <div class="af-barras">
+                    <div class="af-fila"><span class="af-tipo">Manipulación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:100%;background:#ffd700">100%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Emisión</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#4a9eff">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Materialización</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#4aff9e">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Potenciación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Transmutación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:40%;background:#333">40%</div></div></div>
+                    <div class="af-fila af-fila-espec"><span class="af-tipo">Especialización</span>
+                        <div class="af-barra-wrap af-barra-espec"><span>Sin relación definida</span></div></div>
+                </div>
+            </div>
+
+            <!-- MATERIALIZADOR -->
+            <div class="af-card" data-color="#4aff9e">
+                <div class="af-header" style="border-color:#4aff9e">
+                    <span style="color:#4aff9e">Materializador</span>
+                    <span class="af-kanji">具現化系</span>
+                </div>
+                <div class="af-barras">
+                    <div class="af-fila"><span class="af-tipo">Materialización</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:100%;background:#4aff9e">100%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Transmutación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#b388ff">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Manipulación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:80%;background:#ffd700">80%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Potenciación</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:60%;background:#555">60%</div></div></div>
+                    <div class="af-fila"><span class="af-tipo">Emisión</span>
+                        <div class="af-barra-wrap"><div class="af-fill" style="width:40%;background:#333">40%</div></div></div>
+                    <div class="af-fila af-fila-espec"><span class="af-tipo">Especialización</span>
+                        <div class="af-barra-wrap af-barra-espec"><span>Sin relación definida</span></div></div>
+                </div>
+            </div>
+
+            <!-- ESPECIALISTA -->
+            <div class="af-card af-card-espec" data-color="#ff9944">
+                <div class="af-header" style="border-color:#ff9944">
+                    <span style="color:#ff9944">Especialista</span>
+                    <span class="af-kanji">特質系</span>
+                </div>
+                <div class="af-espec-contenido">
+                    <p>Los Especialistas no siguen las reglas normales de afinidad. No existe una compatibilidad porcentual fija con ninguna otra categoría.</p>
+                    <p>Su afinidad puede cambiar dependiendo de condiciones únicas, talento natural o eventos extremos. Por esta razón, ningún tipo de Nen posee una relación equilibrada o predecible con la Especialización.</p>
+                    <div class="af-espec-tag">Fuera del sistema estándar</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         DESPERTAR + PRUEBA DEL AGUA
+    ═══════════════════════════════════════ -->
+    <section class="nen-seccion fondo-b">
+        <div class="ns-header">
+            <div class="ns-linea"></div>
+            <h2>Despertar del Nen</h2>
+            <div class="ns-linea"></div>
+        </div>
+
+        <div class="despertar-contenedor">
+
+            <div class="dsp-card dsp-normal">
+                <div class="dsp-icono">🌱</div>
+                <h3>Método Gradual</h3>
+                <p>El método correcto. Entrenamiento guiado por un maestro — el individuo aprende primero a sentir su energía antes de liberarla. Fortalece el cuerpo, estabiliza la mente, permite desarrollar Ten, Zetsu y Ren sin riesgos extremos.</p>
+                <p>Suele tomar meses o años alcanzar dominio básico.</p>
+                <div class="dsp-tag verde">Método recomendado</div>
+            </div>
+
+            <div class="dsp-card dsp-peligroso">
+                <div class="dsp-icono">⚡</div>
+                <h3>Despertar Forzado — Prohibido</h3>
+                <p>Un usuario avanzado libera enorme cantidad de aura sobre otra persona para forzar la apertura inmediata de sus nodos. Presión energética extrema — puede provocar colapso físico, daño irreversible o muerte.</p>
+                <div class="dsp-caso">
+                    <span class="dsp-caso-label">Caso documentado en esta historia</span>
+                    <p>Máximo Zoldyck despertó su Nen mediante este método. Abrió todos sus nodos en aproximadamente dos horas y sobrevivió por muy poco. Logró dominar Ten, Zetsu y Ren en un tiempo considerado imposible para los estándares normales del Nen.</p>
+                </div>
+                <div class="dsp-tag rojo">Método prohibido</div>
+            </div>
+
+            <div class="dsp-card dsp-agua">
+                <div class="dsp-icono">💧</div>
+                <h3>Prueba del Agua — 水見式</h3>
+                <p>Método tradicional para descubrir la afinidad. Una hoja sobre un vaso de agua — el usuario libera su aura usando Ren. La reacción del agua revela su tipo natural.</p>
+                <div class="prueba-lista">
+                    <div class="pr-item"><span class="pr-badge" style="background:#ff4444">Potenciador</span><span>Aumenta el volumen del agua</span></div>
+                    <div class="pr-item"><span class="pr-badge" style="background:#4a9eff">Emisor</span><span>Cambia el color del agua</span></div>
+                    <div class="pr-item"><span class="pr-badge" style="background:#ffd700;color:#000">Manipulador</span><span>La hoja comienza a moverse</span></div>
+                    <div class="pr-item"><span class="pr-badge" style="background:#b388ff">Transmutador</span><span>Cambia el sabor o textura</span></div>
+                    <div class="pr-item"><span class="pr-badge" style="background:#4aff9e;color:#000">Materializador</span><span>Aparecen impurezas en el vaso</span></div>
+                    <div class="pr-item"><span class="pr-badge" style="background:#ff9944;color:#000">Especialista</span><span>Fenómeno único, no clasificable</span></div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- NEN POST MORTEM -->
+        <div class="post-mortem">
+            <div class="pm-kanji">死</div>
+            <div class="pm-texto">
+                <h3>Nen Post Mortem — 死後の念</h3>
+                <p>El Nen no desaparece tras la muerte. Si la voluntad del usuario es lo suficientemente fuerte, su aura puede permanecer activa después de morir — manteniendo habilidades activas o ejecutando órdenes establecidas antes del fallecimiento. El Nen post mortem es generalmente más poderoso que en vida. Algunos de los combates más peligrosos del universo HxH involucran habilidades de usuarios ya muertos.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Wiki creada por su autor · Universo propio · Inspirado en Hunter x Hunter</p>
+    </footer>
+
+    <script src="js/nen.js"></script>
+</body>
+</html>
